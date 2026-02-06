@@ -1,0 +1,28 @@
+{
+  "trained_at_utc": "2026-02-06T18:05:19.184098+00:00",
+  "model_type": "IsolationForest",
+  "random_seed": 42,
+  "contamination": 0.03,
+  "training_rows": 1440,
+  "feature_count": 11,
+  "feature_columns": [
+    "node_cpu_usage_percent",
+    "node_memory_usage_percent",
+    "node_disk_usage_percent",
+    "pod_restarts_total_rate",
+    "pending_pods_count",
+    "deployment_replica_mismatch",
+    "http_requests_per_second",
+    "http_error_rate",
+    "http_latency_p95_ms",
+    "apiserver_request_rate",
+    "etcd_disk_fs_usage_percent"
+  ],
+  "baseline_score_stats": {
+    "mean": 0.08864480364274982,
+    "std": 0.03416835132144279,
+    "min": -0.0637983865287296,
+    "max": 0.14458262963610524
+  },
+  "notes": "Baseline model trained on synthetic Kubernetes-like metrics."
+}

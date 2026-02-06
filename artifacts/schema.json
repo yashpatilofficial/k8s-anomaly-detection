@@ -1,0 +1,18 @@
+{
+  "features": [
+    "node_cpu_usage_percent",
+    "node_memory_usage_percent",
+    "node_disk_usage_percent",
+    "pod_restarts_total_rate",
+    "pending_pods_count",
+    "deployment_replica_mismatch",
+    "http_requests_per_second",
+    "http_error_rate",
+    "http_latency_p95_ms",
+    "apiserver_request_rate",
+    "etcd_disk_fs_usage_percent"
+  ],
+  "timestamp_column": "timestamp",
+  "label_column": null,
+  "description": "Expected input schema for Kubernetes metrics anomaly detection model."
+}
